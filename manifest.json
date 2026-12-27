@@ -1,0 +1,15 @@
+{
+  "name": "大时代天气",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "战图天气与光效。全图切换、局部框选、屋顶遮挡和个人画质。",
+  "icon": "https://kexinzhanga.github.io/dashidai-weather/weather.svg",
+  "background_url": "https://kexinzhanga.github.io/dashidai-weather/background.html",
+  "action": {
+    "title": "大时代天气",
+    "icon": "https://kexinzhanga.github.io/dashidai-weather/weather.svg",
+    "popover": "https://kexinzhanga.github.io/dashidai-weather/weather.html",
+    "width": 368,
+    "height": 620
+  }
+}
