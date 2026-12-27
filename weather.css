@@ -69,3 +69,31 @@ select{background:var(--card);border:1px solid #395063;border-radius:9px;padding
 #notice:empty{display:none}
 @media(max-width:326px){section{padding:12px 10px}.grid{gap:4px}.tile{font-size:12px}.tile.on:after{display:none}header{padding-left:14px}.brand{letter-spacing:1px}nav{padding:0 6px}.zone small{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.mapTitle>span,.status>span,.mapLink b{display:block;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;letter-spacing:.3px}
+.mapTitle>span{font-weight:600}.mapTitle button{flex:none}
+.status>span{max-width:75%}.status:before{flex:none}
+.mapLink{width:100%;border:1px solid #31475e;border-radius:11px;background:#17283a;gap:12px;margin-top:9px;color:#a3d9f7;padding:13px;text-align:left}
+.mapLink span{font-size:12px;color:var(--gold);flex:none}
+.mapLink b{color:#e5effb;flex:1;font-weight:500}
+.hint{display:flex;gap:8px;align-items:center;padding:21px 0;font-size:13px;color:#afc2d4}
+header{height:102px;padding:12px 18px}h1{font-size:26px}
+section .tile{height:53px}section .grid{margin-top:9px}
+section .foot{margin-top:10px}section .tune{margin-top:12px;padding-top:11px}
+section .slider+.slider{margin-top:5px}
+.inline{margin:0;background:#111d2a}
+.inline #app{padding:5px 9px 6px}
+.inline .mapTitle{min-height:23px}
+.inline .mapTitle>span{font-size:12px;color:#f5e2c2}
+.inline .tile{height:42px;gap:2px;font-size:11px;border-radius:7px}
+.inline .grid{gap:4px;margin-top:5px}
+.inline .tile.on:after{width:4px;height:4px;right:3px;top:3px}
+.inline .tune{margin-top:9px;padding-top:6px}
+.inline .slider{font-size:12px}.inline .slider+.slider{margin-top:2px}
+.inline .slider>.row{min-height:17px}.inline .slider .line{gap:4px}
+.inline .slider svg{width:14px;height:14px}.inline input[type=range]{height:18px;margin-top:1px}
+.inline .small{font-size:11px;padding:4px 3px;gap:4px}
+.inline .foot{margin-top:6px}
+.inline #notice{font-size:11px}
+@media(max-width:245px){.inline #app{padding:5px}.inline .tile{font-size:10.5px}.inline .grid{gap:3px}.inline .tile svg{height:17px}}
+

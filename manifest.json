@@ -1,8 +1,8 @@
 {
   "name": "大时代天气",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "manifest_version": 1,
-  "description": "战图天气与光效。全图切换、局部框选、屋顶遮挡和个人画质。",
+  "description": "选中地图，在更多菜单添加天气。按地图保存效果，支持局部天气、屋顶遮挡与个人画质。",
   "icon": "https://kexinzhanga.github.io/dashidai-weather/weather.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-weather/background.html",
   "action": {
