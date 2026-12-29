@@ -1,6 +1,6 @@
 {
   "name": "大时代天气",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "manifest_version": 1,
   "description": "选中地图，在更多菜单添加天气。按地图保存效果，支持局部天气、屋顶遮挡与个人画质。",
   "icon": "https://kexinzhanga.github.io/dashidai-weather/weather.svg",
